@@ -1,6 +1,6 @@
 cask "lazyspace" do
-  version "0.7.0"
-  sha256 "02b99d2ade924b956074a05371657e7e656ac89e8d2ec726777505ebec889431"
+  version "0.8.0"
+  sha256 "a20a88e850fb02c6e14996f35ad158017fbfdd30941084e50d005a4ac8ccf087"
 
   url "https://github.com/mssoftjp/LazySpace/releases/download/v#{version}/LazySpace-#{version}-arm64.dmg"
   name "LazySpace"
@@ -25,8 +25,11 @@ cask "lazyspace" do
 
   caveats do
     <<~EOS
-      Open LazySpace and turn it on in System Settings > Privacy & Security >
-      Device Control and Data Access.
+      Open LazySpace and follow the setup guide if it asks for access.
+      On macOS 27.3 or later, arrangement requires System & App Protection Override.
+      This grants full control of your Mac and access to all your data.
+      On macOS 27.0–27.2, turn on LazySpace in Device Control and Data Access.
+      Return to LazySpace and click Start Automatic Arrangement.
       Use the menu bar's Check Windows… command to check access and window eligibility.
     EOS
   end
