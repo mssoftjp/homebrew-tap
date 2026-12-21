@@ -1,6 +1,6 @@
 cask "lazyspace" do
-  version "0.8.0"
-  sha256 "a20a88e850fb02c6e14996f35ad158017fbfdd30941084e50d005a4ac8ccf087"
+  version "0.8.1"
+  sha256 "225bd91ea20af37ecff9fc1de3462e7204a3fbc47478c902b87bd6919e7bf518"
 
   url "https://github.com/mssoftjp/LazySpace/releases/download/v#{version}/LazySpace-#{version}-arm64.dmg"
   name "LazySpace"
